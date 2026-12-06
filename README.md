@@ -18,7 +18,7 @@ Free, and ad-free Windows desktop music and media player with a combination of t
     <a href="#-planned-features">Planned Features</a> •
     <a href="#-how-it-will-run">How It Will Run</a> •
     <a href="#-roadmap">Roadmap</a> •
-    <a href="https://discord.gg/YOUR_DISCORD_INVITE">Discord</a>
+    <a href="https://discord.gg/zPMvDX5Bg6">Discord</a>
   </p>
 </div>
 
