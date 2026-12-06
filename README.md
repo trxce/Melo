@@ -1,5 +1,16 @@
 <p align="center"><img src="assets/icon.png" width="96" alt="Melo"></p>
 
+<p>
+    <img src="https://img.shields.io/badge/Status-In%20Development-orange?style=for-the-badge" alt="Status In Development" />
+    <img src="https://img.shields.io/badge/Platform-Windows%2010%20%7C%2011-blue?style=for-the-badge&logo=windows" alt="Platform Windows" />
+    <img src="https://img.shields.io/badge/Python-3.10%2B-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python 3.10+" />
+    <img src="https://img.shields.io/badge/License-MIT-green?style=for-the-badge" alt="License MIT" />
+  </p>
+
+  <p>
+    <a href="https://discord.gg/eJTh3Kt7a">Discord</a>
+  </p>
+
 # Melo
 
 An ad-free, personal **Windows desktop music player**. Stream from YouTube Music on the fly (nothing is
